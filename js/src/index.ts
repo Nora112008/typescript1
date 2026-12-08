@@ -96,10 +96,31 @@ interface IUser {
 class
 object
 constructor
+Accessor Specifier or Accessor Modifier [public , private, protected]
+Encapsulation
 
 
 */
 
+
+class Student {
+    // Properties
+    private name: string = "";
+
+    public constructor(name: string){
+        this.name = name;
+    }
+    
+    
+    // Methods
+    public printName(){
+        return this.name
+    }
+}
+
+let s1: Student = new Student("ali");
+console.log(s1.printName());
+/*
 class Student {
     // Properties
     public name: string = "";
@@ -119,3 +140,6 @@ class Student {
 }
 
 let s1: Student = new Student("ahmed", 30,"male");
+
+let s2: Student = new Student("ali", 20,"male");
+*/
