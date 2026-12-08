@@ -106,6 +106,7 @@ Encapsulation
 class Student {
     // Properties
     private name: string = "";
+    private age: number = 0;
 
     public constructor(name: string){
         this.name = name;
@@ -116,9 +117,23 @@ class Student {
     public printName(){
         return this.name
     }
+    public getAge():number{
+        return this.age
+    }
+
+    public setAge(age: number):void{
+        if(age >= 18){
+            this.age = age;
+        }else{
+            console.log("error");
+        }
+    }
 }
 
 let s1: Student = new Student("ali");
+s1.setAge(20);
+
+console.log(s1.getAge());
 console.log(s1.printName());
 /*
 class Student {

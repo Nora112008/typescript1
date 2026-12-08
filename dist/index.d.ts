@@ -30,4 +30,13 @@ declare let user: test;
 interface IUser {
     name: string;
 }
+declare class Student {
+    private name;
+    private age;
+    constructor(name: string);
+    printName(): string;
+    getAge(): number;
+    setAge(age: number): void;
+}
+declare let s1: Student;
 //# sourceMappingURL=index.d.ts.map
