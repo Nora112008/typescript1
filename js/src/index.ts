@@ -91,5 +91,31 @@ let user: test = {
 
 interface IUser {
     name: string,
-    
 }
+/*
+class
+object
+constructor
+
+
+*/
+
+class Student {
+    // Properties
+    public name: string = "";
+    public age: number = 0;
+    public gender: string = "";
+
+
+    //Methods
+    public constructor(name: string, age: number, gender: string){
+        this.name = name;
+        this.age = age;
+        this.gender= gender;
+    }
+    public study(): void{
+        console.log("Studying");
+    }
+}
+
+let s1: Student = new Student("ahmed", 30,"male");
